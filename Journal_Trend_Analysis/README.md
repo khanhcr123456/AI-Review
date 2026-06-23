@@ -1,1 +1,2 @@
 # Journal Trend Analysis
+Hello
